@@ -1,4 +1,4 @@
-Question 16 of Project Euler is here:
+Question 15 of Project Euler is here:
 https://projecteuler.net/problem=15
 
 ## Math solution
