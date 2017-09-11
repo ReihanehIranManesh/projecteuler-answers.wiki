@@ -3,7 +3,7 @@ Question 1 of Project Euler is here
 
 ## Math Solution
 
-## Programming Solutions
+## Programming Solution
 
 
 
