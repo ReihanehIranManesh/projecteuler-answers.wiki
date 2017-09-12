@@ -7,6 +7,11 @@ If you just pay **50000** _Rials_ per month you can
 Here is the link:<http://payamdaroosaz.ir>
 
 
-![GitHub Logo](/images/logo.png)
-Format: ![Alt Text](url)
+```javascript
+function fancyAlert(arg) {
+  if(arg) {
+    $.facebox({div:'#foo'})
+  }
+}
+```
 
