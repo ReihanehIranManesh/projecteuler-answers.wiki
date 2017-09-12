@@ -7,11 +7,5 @@ If you just pay **50000** _Rials_ per month you can
 Here is the link:<http://payamdaroosaz.ir>
 
 
-```javascript
-function fancyAlert(arg) {
-  if(arg) {
-    $.facebox({div:'#foo'})
-  }
-}
-```
+
 
